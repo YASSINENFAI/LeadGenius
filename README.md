@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 # 🚀 LeadGenius
@@ -91,6 +93,8 @@ npx prisma migrate dev
 
 # 5. Start the app
 npm run dev
+# In a separate terminal:
+npm run dev:web
 ```
 
 ### Access the App
